@@ -4,7 +4,7 @@ fastapi==0.115.5
 langchain-core==1.7.6
 langchain-nvidia-ai-endpoints==1.4.2
 langchain==1.4.7
-langchain-community==0.3.27
+langchain-community==0.4.2
 pymilvus==2.5.5
 python-multipart==0.0.33
 unstructured[all-docs]==0.18.18
